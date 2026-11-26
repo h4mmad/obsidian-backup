@@ -1,0 +1,2 @@
+1. No deadlock should occur, when one process is amending the record, all other processes should wait, there should be no contention of resources between the processes.
+2. So during concurrency, we need to handle it in such a way that no two processes can enter the amend code.

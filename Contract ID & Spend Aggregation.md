@@ -1,0 +1,6 @@
+- Why is it required? -> to check if a value exceeds threshold set by sap, sap does the accounting logic of total cumulative spend and enforces a contract ID if value exceeds.
+- The Contract ID API SAP side is only used to check if a valid contract ID is present?
+- If that API also validates the PO along with contract ID, then will the contract ID pre-check be redundant?
+	- Cause if user copy pastes the id, chances of it being rejected are low
+	- If user manually types it in, chances of it being rejected increase
+	- If user types in random shit, will be rejected but at submit that validation will handle it.

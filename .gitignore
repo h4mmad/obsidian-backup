@@ -1,0 +1,6 @@
+# Obsidian per-device state (changes constantly, not worth backing up)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+.DS_Store

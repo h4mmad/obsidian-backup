@@ -1,0 +1,16 @@
+Customer ID = 1
+### Inbound Message Types
+"adjustment-create"
+"creditDebitNote-create"
+"invoice-create"
+"invoice-match"
+"ledgers-create"
+"ledgers-update"
+"products-create"
+"products-edit"
+"purchase-order-create"
+"purchase-order-edit"
+"stock-inward"
+"supplier-create"
+"supplier-enlist"
+"supplier-update"

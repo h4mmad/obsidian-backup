@@ -1,0 +1,1 @@
+Different teams responsible in procurement

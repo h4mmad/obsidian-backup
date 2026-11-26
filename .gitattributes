@@ -1,0 +1,4 @@
+*.md filter=redact
+*.json filter=redact
+*.canvas filter=redact
+*.txt filter=redact

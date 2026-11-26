@@ -1,0 +1,1 @@
+1. Outbound data is sent without the template.
